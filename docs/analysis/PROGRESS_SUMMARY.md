@@ -266,7 +266,7 @@ python make_figures.py
 
 ### Run with specific noise profile
 ```bash
-cd /home/echo_/Code/asciimath/coherence-gravity-coupling
+cd <workspace>/coherence-gravity-coupling
 python examples/refined_feasibility.py --profile cryo_moderate
 ```
 

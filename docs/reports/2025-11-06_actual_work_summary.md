@@ -382,7 +382,7 @@ torque, not testing duality.
 
 **Can you verify?**
 ```bash
-cd /home/echo_/Code/asciimath/coherence-gravity-coupling
+cd <workspace>/coherence-gravity-coupling
 
 # Check new code files
 wc -l src/analysis/curvature_adaptive_mesh_refinement.py

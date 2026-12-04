@@ -104,7 +104,7 @@ Key finding: Tabletop torsion balance can detect coherence-induced torque signal
 
 ```bash
 # Create clean archive (excluding cache, pycache, git)
-cd /home/echo_/Code/asciimath/
+cd <workspace>/
 tar -czf coherence-gravity-coupling-v1.0.0.tar.gz \
   --exclude='coherence-gravity-coupling/.git' \
   --exclude='coherence-gravity-coupling/results/cache' \

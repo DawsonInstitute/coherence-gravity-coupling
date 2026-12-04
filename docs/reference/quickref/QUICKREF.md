@@ -2,7 +2,7 @@
 
 ## Installation & Setup
 ```bash
-cd /home/echo_/Code/asciimath/coherence-gravity-coupling
+cd <workspace>/coherence-gravity-coupling
 # Dependencies: numpy, scipy, matplotlib, pytest
 python -m pytest tests/ -v  # Verify installation
 ```

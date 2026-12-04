@@ -102,7 +102,7 @@ The framework maintains clear distinctions:
 
 ```bash
 # Generate data
-cd /home/echo_/Code/asciimath/coherence-gravity-coupling
+cd <workspace>/coherence-gravity-coupling
 python scripts/run_bsm_bounds.py
 python scripts/generate_bsm_tables.py
 
